@@ -1,0 +1,25 @@
+{
+  "name": "being_infinity_workshop24-1",
+  "version": "1.0.0",
+  "description": "",
+  "main": "server.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node server.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/akshayapendli105-droid/being_infinity_workshop24.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/akshayapendli105-droid/being_infinity_workshop24/issues"
+  },
+  "homepage": "https://github.com/akshayapendli105-droid/being_infinity_workshop24#readme",
+  "dependencies": {
+    "express": "^5.3.0"
+  }
+}
